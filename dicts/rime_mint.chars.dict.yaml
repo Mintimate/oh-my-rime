@@ -3,7 +3,7 @@
 #https://github.com/amzxyz/rime-wanxiang-data
 ---
 name: rime_mint.chars
-version: "2026-10-29"
+version: "2026-11-29"
 sort: by_weight
 
 ...
@@ -13026,6 +13026,7 @@ sort: by_weight
 𩙯	héng	1
 𪏓	héng	1
 𫰟	héng	1
+噷	hm	1
 红	hóng	24527
 洪	hóng	2948
 宏	hóng	2653
@@ -14259,9 +14260,9 @@ sort: by_weight
 挥	huī	2895
 灰	huī	2750
 辉	huī	736
-恢	huī	727
+悔	huǐ	727
 徽	huī	718
-悔	huǐ	715
+恢	huī	703
 慧	huì	690
 绘	huì	655
 毁	huǐ	622
@@ -18530,6 +18531,7 @@ sort: by_weight
 懏	jùn	38
 攈	jùn	38
 銁	jūn	38
+鋆	jūn	35
 筠	jūn	28
 陖	jùn	23
 葰	jùn	20
@@ -20540,6 +20542,7 @@ sort: by_weight
 累	lěi	5143
 泪	lèi	5040
 累	lèi	4939
+嘞	lei	2141
 蕾	lěi	1387
 垒	lěi	894
 磊	lěi	569
@@ -20572,7 +20575,6 @@ sort: by_weight
 蕌	lěi	150
 勒	lēi	148
 擂	léi	142
-嘞	lei	141
 鑸	lěi	136
 纇	lèi	134
 櫑	léi	134
@@ -26069,7 +26071,6 @@ sort: by_weight
 浽	něi	1
 餧	něi	1
 㐻	nèi	1
-㖏	nèi	1
 㘨	nèi	1
 㨅	nèi	1
 㼏	něi	1
@@ -26482,6 +26483,7 @@ sort: by_weight
 齧	niè	113
 糱	niè	97
 帇	niè	92
+㖏	niè	91
 躡	niè	87
 囁	niè	82
 顳	niè	82
@@ -29951,12 +29953,12 @@ sort: by_weight
 擒	qín	527
 芹	qín	509
 禽	qín	458
-嗪	qín	445
+噙	qín	445
 芩	qín	426
 檎	qín	408
 溱	qín	408
 衾	qīn	393
-噙	qín	380
+嗪	qín	380
 揿	qìn	374
 骎	qīn	309
 吣	qìn	302
@@ -38848,7 +38850,7 @@ sort: by_weight
 惜	xī	873
 析	xī	842
 细	xì	799
-嘻	xī	771
+吸	xī	771
 袭	xí	753
 晰	xī	713
 稀	xī	707
@@ -38858,7 +38860,7 @@ sort: by_weight
 夕	xī	680
 熙	xī	661
 膝	xī	655
-吸	xī	647
+嘻	xī	647
 牺	xī	611
 媳	xí	598
 隙	xì	594
@@ -46267,13 +46269,13 @@ sort: by_weight
 元	yuán	276319
 缘	yuán	5513
 员	yuán	5402
+圆	yuán	4388
 袁	yuán	4286
 院	yuàn	4071
 源	yuán	3867
 远	yuǎn	3673
 园	yuán	3489
 愿	yuàn	3314
-圆	yuán	1188
 媛	yuán	1120
 援	yuán	747
 怨	yuàn	742
@@ -48658,11 +48660,11 @@ sort: by_weight
 秩	zhì	625
 稚	zhì	593
 蜘	zhī	555
-挚	zhì	552
+掷	zhì	552
 侄	zhí	532
 帜	zhì	518
+挚	zhì	502
 趾	zhǐ	502
-掷	zhì	502
 窒	zhì	475
 酯	zhǐ	394
 痔	zhì	381

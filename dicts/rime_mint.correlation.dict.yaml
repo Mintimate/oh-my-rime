@@ -4,7 +4,7 @@
 #错音错字对照表
 ---
 name: rime_mint.correlation
-version: "2026-10-29"
+version: "2026-11-29"
 sort: by_weight
 
 ...
@@ -24,6 +24,7 @@ sort: by_weight
 毛坯房	máo pēi fáng	440	毛坯(pī)房
 不着痕迹	bù zháo hén jì	100	不着(zhuó)痕迹
 精诚所至	jīn chéng suǒ zhì	100	(jīng)非金
+鼻塞	bí sāi	100	鼻塞(sè)
 粳米	gēng mǐ	100	粳(jīng)米
 籼米	shān mǐ	100	籼(xiān)米
 靓妆	liàng zhuāng	100	靓(jìng)妆

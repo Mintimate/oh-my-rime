@@ -4,7 +4,7 @@
 #(历史人物、学者、作家、政治家、企业家、公众人物等)
 ---
 name: rime_mint.famous
-version: "2026-10-29"
+version: "2026-11-29"
 sort: by_weight
 
 ...
@@ -88,6 +88,7 @@ sort: by_weight
 蔡琰	cài yǎn	15
 蔡阳	cài yáng	508
 蔡邕	cài yōng	664
+蔡赟	cài yūn	30
 蔡泽	cài zé	558
 残雪	cán xuě	2123
 曹昂	cáo áng	706
@@ -156,9 +157,11 @@ sort: by_weight
 陈玲	chén líng	747
 陈漫	chén màn	489
 陈美	chén měi	994
+陈梦	chén mèng	30
 陈敏	chén mǐn	1040
 陈欧	chén ōu	783
 陈鹏	chén péng	732
+陈玘	chén qǐ	30
 陈群	chén qún	761
 陈睿	chén ruì	647
 陈深	chén shēn	846
@@ -297,6 +300,7 @@ sort: by_weight
 丁墨	dīng mò	680
 丁宁	dīng níng	273
 丁谓	dīng wèi	45
+丁霞	dīng xiá	30
 丁蟹	dīng xiè	212
 丁仪	dīng yí	412
 丁原	dīng yuán	90
@@ -357,7 +361,7 @@ sort: by_weight
 杜鹏	dù péng	630
 杜普	dù pǔ	657
 杜桑	dù sāng	549
-杜莎	dù shā	1184
+杜莎	dù shā	284
 杜尚	dù shàng	342
 杜诗	dù shī	252
 杜松	dù sōng	125
@@ -424,6 +428,7 @@ sort: by_weight
 凤歌	fèng gē	282
 冯劫	féng jié	46
 冯轲	féng kē	1022
+冯坤	féng kūn	30
 丰乐	fēng lè	2772
 冯仑	féng lún	332
 冯唐	féng táng	966
@@ -460,6 +465,9 @@ sort: by_weight
 傅莹	fù yíng	60
 傅颖	fù yǐng	38
 傅说	fù yuè	1170
+盖茨	gài cí	703
+盖聂	gài niè	5194
+盖伊	gài yī	188
 该隐	gāi yǐn	270
 甘地	gān dì	1017
 高岗	gāo gǎng	63
@@ -473,16 +481,13 @@ sort: by_weight
 高云	gāo yún	100
 高湛	gāo zhàn	889
 告子	gào zǐ	64
-盖茨	gě cí	703
 歌德	gē dé	3174
 戈尔	gē ěr	235
 格非	gé fēi	782
 葛洪	gě hóng	305
 戈林	gē lín	580
 格美	gé měi	16
-盖聂	gě niè	5194
 戈雅	gē yǎ	864
-盖伊	gě yī	188
 耿纯	gěng chún	54
 耿恭	gěng gōng	630
 耿介	gěng jiè	90
@@ -567,9 +572,11 @@ sort: by_weight
 汉武	hàn wǔ	779
 韩信	hán xìn	1353
 韩休	hán xiū	139
+韩旭	hán xù	30
 韩玄	hán xuán	164
 韩弇	hán yǎn	1
 韩愈	hán yù	2245
+韩悦	hán yuè	30
 韩昭	hán zhāo	639
 韩缜	hán zhěn	342
 韩正	hán zhèng	178
@@ -788,6 +795,7 @@ sort: by_weight
 鉴真	jiàn zhēn	67
 江澄	jiāng chéng	68
 蒋川	jiǎng chuān	283
+江川	jiāng chuān	30
 蒋凡	jiǎng fán	650
 江藩	jiāng fān	286
 江妃	jiāng fēi	58
@@ -865,7 +873,7 @@ sort: by_weight
 科斯	kē sī	326
 柯特	kē tè	436
 肯尼	kěn ní	468
-孔蒂	kǒng dì	2707
+孔蒂	kǒng dì	707
 孔辉	kǒng huī	221
 孔卡	kǒng kǎ	2382
 孔孟	kǒng mèng	528
@@ -906,6 +914,7 @@ sort: by_weight
 蓝玉	lán yù	94
 兰芝	lán zhī	449
 朗诺	lǎng nuò	47
+郎平	láng píng	1076
 嫪毐	lào ǎi	656
 老聃	lǎo dān	141
 劳尔	láo ěr	1215
@@ -952,8 +961,10 @@ sort: by_weight
 李玲	lǐ líng	1231
 离娄	lí lóu	25
 黎曼	lí màn	612
+李梦	lǐ mèng	30
 李敏	lǐ mǐn	2289
 黎敏	lí mǐn	153
+李娜	lǐ nà	30
 李鹏	lǐ péng	197
 李强	lǐ qiáng	593
 李儒	lǐ rú	134
@@ -1021,6 +1032,7 @@ sort: by_weight
 林冲	lín chōng	1451
 林聪	lín cōng	31
 林达	lín dá	326
+林丹	lín dān	2336
 林旦	lín dàn	378
 林动	lín dòng	818
 林铎	lín duó	450
@@ -1246,6 +1258,7 @@ sort: by_weight
 马莉	mǎ lì	128
 马林	mǎ lín	376
 马麟	mǎ lín	300
+马琳	mǎ lín	30
 马隆	mǎ lóng	693
 马敏	mǎ mǐn	121
 马鸣	mǎ míng	701
@@ -1667,6 +1680,7 @@ sort: by_weight
 孙乾	sūn qián	422
 孙权	sūn quán	15687
 孙伟	sūn wěi	970
+孙雯	sūn wén	759
 孙文	sūn wén	163
 孙武	sūn wǔ	1630
 孙吴	sūn wú	1450
@@ -1675,6 +1689,7 @@ sort: by_weight
 孙颖	sūn yǐng	404
 孙勇	sūn yǒng	638
 孙瑜	sūn yú	60
+孙悦	sūn yuè	30
 孙资	sūn zī	42
 索超	suǒ chāo	104
 梭罗	suō luó	612
@@ -1763,6 +1778,7 @@ sort: by_weight
 王弼	wáng bì	308
 王勃	wáng bó	178
 王粲	wáng càn	530
+王昶	wáng chǎng	30
 王充	wáng chōng	122
 王宠	wáng chǒng	97
 王丹	wáng dān	69
@@ -1772,6 +1788,7 @@ sort: by_weight
 王艮	wáng gěn	82
 王翰	wáng hàn	603
 王浩	wáng hào	844
+王皓	wáng hào	30
 王龁	wáng hé	198
 汪华	wāng huá	351
 王辉	wáng huī	1421
@@ -1789,7 +1806,6 @@ sort: by_weight
 王俊	wáng jùn	1264
 王朗	wáng lǎng	983
 王磊	wáng lěi	2168
-王力	wáng lì	135
 王莉	wáng lì	86
 王离	wáng lí	54
 王玲	wáng líng	138
@@ -1799,6 +1815,7 @@ sort: by_weight
 王猛	wáng měng	314
 王冕	wáng miǎn	850
 王敏	wáng mǐn	6348
+王楠	wáng nán	30
 王宁	wáng níng	2292
 王雱	wáng pāng	25
 王鹏	wáng péng	1208
@@ -1904,6 +1921,7 @@ sort: by_weight
 吴杰	wú jié	90
 吴俊	wú jùn	58
 悟空	wù kōng	16425
+武磊	wǔ lěi	30
 吴宓	wú mì	67
 吴鹏	wú péng	315
 吴起	wú qǐ	222
@@ -1912,6 +1930,7 @@ sort: by_weight
 吴王	wú wáng	1111
 武王	wǔ wáng	314
 吴伟	wú wěi	568
+吴曦	wú xī	30
 吴邪	wú xié	411
 武训	wǔ xùn	574
 吴毅	wú yì	317
@@ -2032,6 +2051,7 @@ sort: by_weight
 许浑	xǔ hún	477
 许稷	xǔ jì	91
 许将	xǔ jiāng	83
+徐杰	xú jié	30
 许靖	xǔ jìng	172
 徐克	xú kè	2631
 徐兰	xú lán	815
@@ -2052,6 +2072,7 @@ sort: by_weight
 徐伟	xú wěi	166
 许仙	xǔ xiān	480
 徐翔	xú xiáng	276
+许昕	xǔ xīn	30
 徐宣	xú xuān	20
 徐奕	xú yì	41
 徐勇	xú yǒng	483
@@ -2147,6 +2168,7 @@ sort: by_weight
 杨广	yáng guǎng	1047
 杨过	yáng guò	5787
 杨浩	yáng hào	97
+杨昊	yáng hào	30
 杨衡	yáng héng	55
 杨弘	yáng hóng	108
 杨厚	yáng hòu	55
@@ -2396,11 +2418,13 @@ sort: by_weight
 张玲	zhāng líng	3874
 张鲁	zhāng lǔ	898
 张茂	zhāng mào	774
+张楠	zhāng nán	30
 张宁	zhāng níng	223
 张鹏	zhāng péng	8021
 张骞	zhāng qiān	695
 张倩	zhāng qiàn	608
 张瑞	zhāng ruì	1066
+张帅	zhāng shuài	30
 张说	zhāng shuō	986
 张松	zhāng sōng	886
 张天	zhāng tiān	1246
@@ -2438,6 +2462,7 @@ sort: by_weight
 赵敏	zhào mǐn	4412
 赵普	zhào pǔ	697
 赵强	zhào qiáng	946
+赵睿	zhào ruì	30
 赵奢	zhào shē	1394
 赵昚	zhào shèn	53
 赵佗	zhào tuó	742
@@ -2471,6 +2496,7 @@ sort: by_weight
 郑信	zhèng xìn	60
 郑袖	zhèng xiù	339
 郑玄	zhèng xuán	238
+郑智	zhèng zhì	30
 智伯	zhì bó	73
 芝诺	zhī nuò	641
 治平	zhì píng	301
@@ -2510,6 +2536,7 @@ sort: by_weight
 周磊	zhōu lěi	684
 周琳	zhōu lín	246
 周密	zhōu mì	1052
+周琦	zhōu qí	30
 周强	zhōu qiáng	88
 周锐	zhōu ruì	1661
 宙斯	zhòu sī	455
@@ -2551,11 +2578,13 @@ sort: by_weight
 朱瑞	zhū ruì	106
 朱松	zhū sōng	36
 朱涛	zhū tāo	84
+朱婷	zhū tíng	1233
 朱仝	zhū tóng	163
 朱伟	zhū wěi	248
 朱鲔	zhū wěi	21
 朱温	zhū wēn	104
 朱武	zhū wǔ	42
+朱熹	zhū xī	2166
 朱旭	zhū xù	891
 朱勇	zhū yǒng	1022
 朱祐	zhū yòu	224
@@ -2630,6 +2659,7 @@ sort: by_weight
 阿奎罗	ā kuí luó	242
 阿奎那	ā kuí nà	283
 阿拉贡	ā lā gòng	1950
+阿利松	ā lì sōng	10
 阿连德	ā lián dé	66
 阿隆索	ā lóng suǒ	1579
 阿鲁台	ā lǔ tái	207
@@ -2643,6 +2673,7 @@ sort: by_weight
 阿难陀	ā nán tuó	13
 阿尼亚	ā ní yà	59
 阿涅利	ā niè lì	82
+阿诺德	ā nuò dé	10
 阿披实	ā pī shí	6
 阿庆嫂	ā qìng sǎo	119
 阿萨德	ā sà dé	78
@@ -2667,8 +2698,10 @@ sort: by_weight
 埃弗拉	āi fú lā	264
 艾弗森	ài fú sēn	18
 埃格努	āi gé nǔ	69
+艾格努	ài gé nǔ	10
 矮脚虎	ǎi jiǎo hǔ	518
 埃克曼	āi kè màn	170
+艾克森	ài kè sēn	10
 埃克托	āi kè tuō	151
 埃拉托	āi lā tuō	19
 埃里森	āi lǐ sēn	214
@@ -2782,6 +2815,7 @@ sort: by_weight
 巴曙松	bā shǔ sōng	505
 八思巴	bā sī bā	350
 巴斯德	bā sī dé	357
+巴特勒	bā tè lè	10
 霸王丸	bà wáng wán	3
 巴希尔	bā xī ěr	9
 柏邦妮	bǎi bāng nī	66
@@ -2852,6 +2886,7 @@ sort: by_weight
 班定远	bān dìng yuǎn	346
 班杜拉	bān dù lā	53
 班婕妤	bān jié yú	31
+班凯罗	bān kǎi luó	10
 班克斯	bān kè sī	251
 班尼特	bān ní tè	166
 坂崎良	bǎn qí liáng	66
@@ -3059,6 +3094,7 @@ sort: by_weight
 波塞冬	bō sāi dōng	970
 伯沙撒	bó shā sā	418
 博斯克	bó sī kè	455
+博斯科	bó sī kē	10
 博斯曼	bó sī màn	239
 波斯纳	bō sī nà	116
 博塔斯	bó tǎ sī	213
@@ -3094,6 +3130,7 @@ sort: by_weight
 布鲁姆	bù lǔ mǔ	518
 布卢姆	bù lú mǔ	466
 布鲁诺	bù lǔ nuò	892
+布伦森	bù lún sēn	10
 布迈丁	bù mài dīng	18
 步鑫生	bù xīn shēng	3
 不知火	bù zhī huǒ	837
@@ -3311,6 +3348,7 @@ sort: by_weight
 晁冲之	cháo chōng zhī	230
 晁端礼	cháo duān lǐ	162
 晁公武	cháo gōng wǔ	387
+超级丹	chāo jí dān	10
 超人强	chāo rén qiáng	464
 超日王	chāo rì wáng	9
 晁说之	cháo shuō zhī	297
@@ -3370,6 +3408,7 @@ sort: by_weight
 陈可辛	chén kě xīn	427
 陈老莲	chén lǎo lián	22
 陈立夫	chén lì fū	91
+陈立武	chén lì wǔ	144
 陈良宇	chén liáng yǔ	3
 陈留王	chén liú wáng	69
 陈茂波	chén mào bō	630
@@ -3382,6 +3421,7 @@ sort: by_weight
 陈启礼	chén qǐ lǐ	13
 陈其迈	chén qí mài	634
 陈其美	chén qí měi	104
+陈清晨	chén qīng chén	10
 陈庆炎	chén qìng yán	621
 陈庆之	chén qìng zhī	392
 沉佺期	chén quán qī	50
@@ -3394,6 +3434,7 @@ sort: by_weight
 陈唐山	chén táng shān	567
 陈天桥	chén tiān qiáo	1382
 陈伟鸿	chén wěi hóng	13
+陈伟殷	chén wěi yīn	10
 陈文帝	chén wén dì	35
 陈文茜	chén wén qiàn	22
 陈锡联	chén xī lián	19
@@ -3401,6 +3442,7 @@ sort: by_weight
 陈小千	chén xiǎo qiān	2631
 陈晓卿	chén xiǎo qīng	392
 陈孝正	chén xiào zhèng	1470
+陈幸同	chén xìng tóng	10
 陈戌源	chén xū yuán	860
 陈宣帝	chén xuān dì	28
 陈岩石	chén yán shí	35
@@ -3412,6 +3454,7 @@ sort: by_weight
 陈永华	chén yǒng huá	60
 陈永仁	chén yǒng rén	487
 陈友谅	chén yǒu liàng	929
+陈雨菲	chén yǔ fēi	10
 陈雨露	chén yǔ lù	580
 陈圆圆	chén yuán yuán	160
 陈云林	chén yún lín	616
@@ -3565,6 +3608,7 @@ sort: by_weight
 崔兴宗	cuī xīng zōng	180
 崔玄亮	cuī xuán liàng	256
 崔莺儿	cuī yīng ér	675
+崔永熙	cuī yǒng xī	10
 崔永元	cuī yǒng yuán	2308
 崔玉涛	cuī yù tāo	57
 崔与之	cuī yǔ zhī	292
@@ -3577,6 +3621,7 @@ sort: by_weight
 寸性奇	cùn xìng qí	19
 嵯峨浩	cuó é hào	490
 大彼得	dà bǐ dé	418
+达比修	dá bǐ xiū	10
 大长今	dà cháng jīn	846
 笪重光	dá chóng guāng	13
 大村智	dà cūn zhì	52
@@ -3588,6 +3633,7 @@ sort: by_weight
 达尔文	dá ěr wén	3184
 大耳贼	dà ěr zéi	116
 达芬奇	dá fēn qí	4393
+大奉先	dà fèng xiān	10
 达伽马	dá gā mǎ	110
 达盖尔	dá gài ěr	554
 达加马	dá jiā mǎ	232
@@ -3603,6 +3649,7 @@ sort: by_weight
 大脸妹	dà liǎn mèi	459
 大流士	dà liú shì	430
 达洛特	dá luò tè	399
+大马丁	dà mǎ dīng	10
 达马托	dá mǎ tuō	41
 达涅利	dá niè lì	243
 大鹏王	dà péng wáng	428
@@ -3722,6 +3769,7 @@ sort: by_weight
 德鲁克	dé lǔ kè	556
 德罗巴	dé luó bā	1074
 德罗西	dé luó xī	493
+德罗赞	dé luó zàn	10
 德摩根	dé mó gēn	3
 德尼斯	dé ní sī	6
 德日进	dé rì jìn	518
@@ -3809,6 +3857,7 @@ sort: by_weight
 邓小刚	dèng xiǎo gāng	369
 邓晓芒	dèng xiǎo máng	355
 邓秀新	dèng xiù xīn	9
+邓亚萍	dèng yà píng	10
 邓演达	dèng yǎn dá	41
 邓艳红	dèng yàn hóng	324
 邓一光	dèng yī guāng	9
@@ -3908,6 +3957,7 @@ sort: by_weight
 点秋香	diǎn qiū xiāng	783
 槙文彦	diān wén yàn	315
 刁爱青	diāo ài qīng	760
+刁琳宇	diāo lín yǔ	10
 丁宝桢	dīng bǎo zhēn	204
 丁部领	dīng bù lǐng	536
 丁承宗	dīng chéng zōng	45
@@ -3924,6 +3974,7 @@ sort: by_weight
 丁拉基	dīng lā jī	459
 丁立国	dīng lì guó	207
 丁敏君	dīng mǐn jūn	204
+丁乃通	dīng nǎi tōng	25
 丁能通	dīng néng tōng	212
 丁瓯石	dīng ōu shí	45
 丁确庵	dīng què ān	45
@@ -4392,6 +4443,7 @@ sort: by_weight
 范蕴若	fàn yùn ruò	454
 樊增祥	fán zēng xiáng	6
 范昭子	fàn zhāo zǐ	180
+樊振东	fán zhèn dōng	10
 范振绪	fàn zhèn xù	212
 范正辞	fàn zhèng cí	261
 樊知古	fán zhī gǔ	189
@@ -4448,6 +4500,7 @@ sort: by_weight
 方是民	fāng shì mín	35
 方诗铭	fāng shī míng	468
 方世玉	fāng shì yù	264
+方世忠	fāng shì zhōng	62
 房思瑜	fáng sī yú	346
 方素珍	fāng sù zhēn	3
 方唐镜	fāng táng jìng	22
@@ -4492,6 +4545,7 @@ sort: by_weight
 菲涅耳	fēi niè ěr	334
 费萨尔	fèi sà ěr	97
 腓特烈	féi tè liè	722
+费天王	fèi tiān wáng	10
 费无忌	fèi wú jì	6
 费希尔	fèi xī ěr	349
 费希纳	fèi xī nà	464
@@ -4539,6 +4593,7 @@ sort: by_weight
 冯潇霆	féng xiāo tíng	810
 冯晓宇	féng xiǎo yǔ	153
 冯雪峰	féng xuě fēng	232
+冯彦哲	féng yàn zhé	10
 封银沙	fēng yín shā	52
 冯友兰	féng yǒu lán	791
 丰玉姬	fēng yù jī	205
@@ -4599,6 +4654,7 @@ sort: by_weight
 傅科摆	fù kē bǎi	38
 福克纳	fú kè nà	735
 富克斯	fù kè sī	531
+福克斯	fú kè sī	10
 傅科长	fù kē zhǎng	4
 傅奎清	fù kuí qīng	270
 福拉多	fú lā duō	31
@@ -4696,6 +4752,14 @@ sort: by_weight
 伽罗瓦	gā luó wǎ	716
 伽莫夫	gā mò fū	549
 伽桑狄	gā sāng dí	400
+盖茨比	gài cí bǐ	1482
+盖达尔	gài dá ěr	28
+盖尔曼	gài ěr màn	166
+盖里克	gài lǐ kè	6
+盖伦特	gài lún tè	16
+盖苏文	gài sū wén	644
+盖特纳	gài tè nà	75
+盖乌斯	gài wū sī	204
 甘凤池	gān fèng chí	6
 甘福尔	gān fú ěr	297
 甘夫人	gān fū rén	107
@@ -4805,6 +4869,7 @@ sort: by_weight
 高其倬	gāo qí zhuō	356
 高桥盾	gāo qiáo dùn	19
 高桥弘	gāo qiáo hóng	251
+高桥蓝	gāo qiáo lán	10
 高桥洋	gāo qiáo yáng	9
 高桥裕	gāo qiáo yù	324
 高勤荣	gāo qín róng	261
@@ -4889,11 +4954,9 @@ sort: by_weight
 戈贝尔	gē bèi ěr	911
 戈伯特	gē bó tè	13
 葛长庚	gé cháng gēng	234
-盖茨比	gě cí bǐ	1482
 葛从周	gé cóng zhōu	418
 戈达德	gē dá dé	144
 戈达尔	gē dá ěr	810
-盖达尔	gě dá ěr	28
 戈黛娃	gē dài wá	364
 葛道凯	gé dào kǎi	3
 哥德尔	gē dé ěr	411
@@ -4904,7 +4967,6 @@ sort: by_weight
 葛尔丹	gé ěr dān	59
 戈尔丁	gē ěr dīng	44
 戈尔贡	gē ěr gòng	441
-盖尔曼	gě ěr màn	166
 戈尔曼	gē ěr màn	94
 戈夫曼	gē fū màn	132
 戈公振	gē gōng zhèn	333
@@ -4929,7 +4991,6 @@ sort: by_weight
 格里格	gé lǐ gé	286
 葛利格	gé lì gé	257
 葛立恒	gé lì héng	446
-盖里克	gě lǐ kè	6
 歌利亚	gē lì yà	169
 哥利亚	gē lì yà	97
 格林卡	gé lín kǎ	132
@@ -4937,7 +4998,6 @@ sort: by_weight
 格鲁克	gé lǔ kè	151
 格鲁希	gé lǔ xī	19
 哥伦布	gē lún bù	2154
-盖伦特	gě lún tè	16
 阁罗凤	gé luó fèng	44
 阁逻凤	gé luó fèng	40
 格罗弗	gé luó fú	82
@@ -4956,14 +5016,11 @@ sort: by_weight
 格什温	gé shí wēn	135
 葛守礼	gé shǒu lǐ	133
 哥舒翰	gē shū hàn	374
-盖苏文	gě sū wén	644
 戈塔特	gē tǎ tè	113
-盖特纳	gě tè nà	75
 葛天氏	gé tiān shì	31
 格瓦拉	gé wǎ lā	848
 葛卫东	gé wèi dōng	567
 葛文耀	gé wén yào	531
-盖乌斯	gě wū sī	204
 葛仙翁	gé xiān wēng	302
 葛新爱	gé xīn ài	130
 葛宇路	gé yǔ lù	100
@@ -5070,6 +5127,7 @@ sort: by_weight
 公西赤	gōng xī chì	288
 公西华	gōng xī huá	410
 龚翔麟	gōng xiáng lín	9
+龚翔宇	gōng xiáng yǔ	10
 龚心湛	gōng xīn zhàn	17
 龚心钊	gōng xīn zhāo	266
 龚延明	gōng yán míng	396
@@ -5270,6 +5328,7 @@ sort: by_weight
 郭皇后	guō huáng hòu	170
 郭惠妃	guō huì fēi	234
 郭稽中	guō jī zhōng	45
+国际朱	guó jì zhū	10
 国家玮	guó jiā wěi	126
 郭金龙	guō jīn lóng	666
 郭敬仲	guō jìng zhòng	45
@@ -5290,6 +5349,7 @@ sort: by_weight
 郭太后	guō tài hòu	135
 郭台铭	guō tái míng	132
 郭田勇	guō tián yǒng	6
+郭锡良	guō xī liáng	22
 国姓爷	guó xìng yé	78
 郭药师	guō yào shī	97
 郭永怀	guō yǒng huái	374
@@ -5443,6 +5503,7 @@ sort: by_weight
 郝建秀	hǎo jiàn xiù	3
 郝劲松	hǎo jìn sōng	400
 郝景芳	hǎo jǐng fāng	176
+蒿俊闵	hāo jùn mǐn	10
 郝龙斌	hǎo lóng bīn	16
 郝梦龄	hǎo mèng líng	31
 郝明义	hǎo míng yì	405
@@ -5457,6 +5518,7 @@ sort: by_weight
 贺拔岳	hè bá yuè	3
 何宝荣	hé bǎo róng	1061
 何弼学	hé bì xué	414
+何冰娇	hé bīng jiāo	10
 贺炳炎	hè bǐng yán	526
 何伯权	hé bó quán	35
 赫伯特	hè bó tè	559
@@ -5571,6 +5633,7 @@ sort: by_weight
 黑风怪	hēi fēng guài	328
 黑格尔	hēi gé ěr	5492
 黑嘉嘉	hēi jiā jiā	19
+黑曼巴	hēi màn bā	10
 黑魔仙	hēi mó xiān	248
 黑太子	hēi tài zǐ	63
 黑瞎子	hēi xiā zi	469
@@ -6343,6 +6406,7 @@ sort: by_weight
 黄学禄	huáng xué lù	297
 黄学增	huáng xué zēng	225
 黄亚福	huáng yà fú	360
+黄雅琼	huáng yǎ qióng	10
 黄燕铭	huáng yàn míng	9
 黄延秋	huáng yán qiū	13
 黄彦蓉	huáng yàn róng	306
@@ -6415,6 +6479,7 @@ sort: by_weight
 惠更斯	huì gēng sī	546
 绘里奈	huì lǐ nài	531
 回良玉	huí liáng yù	464
+惠若琪	huì ruò qí	10
 惠特曼	huì tè màn	270
 惠特尼	huì tè ní	232
 惠文后	huì wén hòu	270
@@ -6603,6 +6668,7 @@ sort: by_weight
 贾梅士	jiǎ méi shì	278
 贾米拉	jiǎ mǐ lā	549
 贾米森	jiǎ mǐ sēn	91
+加莫婷	jiā mò tíng	10
 贾木许	jiǎ mù xǔ	482
 加纳乔	jiā nà qiáo	94
 贾南风	jiǎ nán fēng	443
@@ -6615,6 +6681,7 @@ sort: by_weight
 嘉庆帝	jiā qìng dì	107
 贾庆国	jiǎ qìng guó	288
 贾庆林	jiǎ qìng lín	585
+假日哥	jià rì gē	10
 贾荣志	jiǎ róng zhì	194
 贾瑞德	jiǎ ruì dé	387
 贾瑞特	jiǎ ruì tè	224
@@ -6671,6 +6738,7 @@ sort: by_weight
 贾彦璋	jiǎ yàn zhāng	45
 贾扬清	jiǎ yáng qīng	44
 伽椰子	jiā yē zi	1074
+贾一凡	jiǎ yī fán	10
 贾逸祖	jiǎ yì zǔ	38
 贾迎春	jiǎ yíng chūn	22
 贾膺福	jiǎ yīng fú	207
@@ -6750,6 +6818,7 @@ sort: by_weight
 降谷零	jiàng gǔ líng	138
 蒋光慈	jiǎng guāng cí	28
 蒋光鼐	jiǎng guāng nài	16
+蒋光太	jiǎng guāng tài	10
 江国豪	jiāng guó háo	410
 江寒汀	jiāng hán tīng	374
 江浩然	jiāng hào rán	608
@@ -7134,6 +7203,7 @@ sort: by_weight
 觉昌安	jué chāng ān	6
 绝无神	jué wú shén	432
 君奉天	jūn fèng tiān	207
+君子雷	jūn zǐ léi	10
 卡比尔	kǎ bǐ ěr	3
 卡比拉	kǎ bǐ lā	57
 卡布斯	kǎ bù sī	190
@@ -7143,6 +7213,7 @@ sort: by_weight
 卡德加	kǎ dé jiā	999
 卡尔玛	kǎ ěr mǎ	129
 卡尔曼	kǎ ěr màn	50
+卡尔奇	kǎ ěr qí	10
 卡尔森	kǎ ěr sēn	18
 卡夫卡	kǎ fū kǎ	7994
 卡哈尔	kǎ hā ěr	9
@@ -7332,6 +7403,7 @@ sort: by_weight
 库洛洛	kù luò luò	257
 库明加	kù míng jiā	534
 库丘林	kù qiū lín	47
+库日天	kù rì tiān	10
 库什纳	kù shí nà	47
 库伊拉	kù yī lā	22
 库伊特	kù yī tè	572
@@ -7381,6 +7453,7 @@ sort: by_weight
 拉萨尔	lā sà ěr	85
 拉撒路	lā sā lù	119
 拉什迪	lā shí dí	468
+拉师傅	lā shī fu	10
 拉斯金	lā sī jīn	388
 拉提娜	lā tí nà	410
 拉图尔	lā tú ěr	38
@@ -7530,6 +7603,7 @@ sort: by_weight
 李可染	lǐ kě rǎn	104
 里克特	lǐ kè tè	28
 李苦禅	lǐ kǔ chán	38
+利拉德	lì lā dé	10
 黎磊石	lí lěi shí	207
 莉莉艾	lì lì ài	544
 李立国	lǐ lì guó	594
@@ -7570,6 +7644,7 @@ sort: by_weight
 黎圣宗	lí shèng zōng	549
 李士材	lǐ shì cái	130
 李石曾	lǐ shí céng	361
+李诗沣	lǐ shī fēng	10
 李世民	lǐ shì mín	10302
 黎石秋	lí shí qiū	252
 李士群	lǐ shì qún	9
@@ -7627,6 +7702,7 @@ sort: by_weight
 李雪峰	lǐ xuě fēng	9
 李雪莲	lǐ xuě lián	999
 李学勤	lǐ xué qín	173
+李雪芮	lǐ xuě ruì	10
 李寻欢	lǐ xún huān	578
 李迅雷	lǐ xùn léi	680
 里亚德	lǐ yà dé	50
@@ -7642,6 +7718,7 @@ sort: by_weight
 李银河	lǐ yín hé	650
 李银桥	lǐ yín qiáo	102
 黎英海	lí yīng hǎi	207
+李盈莹	lǐ yíng yíng	10
 李永乐	lǐ yǒng lè	2490
 黎友焕	lí yǒu huàn	288
 栗毓美	lì yù měi	7
@@ -7654,6 +7731,7 @@ sort: by_weight
 黎元洪	lí yuán hóng	148
 李元吉	lǐ yuán jí	377
 李远哲	lǐ yuǎn zhé	25
+李月汝	lǐ yuè rǔ	10
 李约瑟	lǐ yuē sè	301
 李云龙	lǐ yún lóng	1363
 李在明	lǐ zài míng	35
@@ -7668,6 +7746,7 @@ sort: by_weight
 李肇星	lǐ zhào xīng	621
 李镇西	lǐ zhèn xī	28
 李政道	lǐ zhèng dào	427
+利指导	lì zhǐ dǎo	10
 黎智英	lí zhì yīng	22
 李柱铭	lǐ zhù míng	3
 李卓人	lǐ zhuó rén	652
@@ -7712,6 +7791,7 @@ sort: by_weight
 梁建国	liáng jiàn guó	410
 梁建章	liáng jiàn zhāng	747
 梁敬帝	liáng jìng dì	16
+梁靖崑	liáng jìng kūn	10
 梁葵石	liáng kuí shí	90
 梁昆淼	liáng kūn miǎo	364
 梁澜石	liáng lán shí	90
@@ -7744,6 +7824,7 @@ sort: by_weight
 良太郎	liáng tài láng	504
 梁太祖	liáng tài zǔ	35
 梁婷婷	liáng tíng tíng	585
+梁伟铿	liáng wěi kēng	10
 梁文道	liáng wén dào	339
 梁武帝	liáng wǔ dì	352
 梁相润	liáng xiāng rùn	45
@@ -7819,6 +7900,7 @@ sort: by_weight
 林凤祥	lín fèng xiáng	25
 林富士	lín fù shì	333
 林甘泉	lín gān quán	374
+林高远	lín gāo yuǎn	10
 林格伦	lín gé lún	38
 林谷芳	lín gǔ fāng	6
 林桂生	lín guì shēng	387
@@ -7878,6 +7960,7 @@ sort: by_weight
 林少华	lín shǎo huá	706
 林生斌	lín shēng bīn	210
 林盛斌	lín shèng bīn	189
+林诗栋	lín shī dòng	10
 林世功	lín shì gōng	410
 林士弘	lín shì hóng	3
 林世杰	lín shì jié	567
@@ -7996,6 +8079,7 @@ sort: by_weight
 刘德华	liú dé huá	4126
 刘弗陵	liú fú líng	581
 刘畊宏	liú gēng hóng	774
+刘国梁	liú guó liáng	10
 刘黑闼	liú hēi tà	223
 刘胡兰	liú hú lán	82
 刘华清	liú huá qīng	597
@@ -8027,6 +8111,7 @@ sort: by_weight
 流沙河	liú shā hé	144
 刘少奇	liú shào qí	276
 刘世锦	liú shì jǐn	40
+刘诗雯	liú shī wén	10
 刘士余	liú shì yú	158
 刘太公	liú tài gōng	78
 刘铁男	liú tiě nán	774
@@ -8300,6 +8385,7 @@ sort: by_weight
 罗超毅	luó chāo yì	324
 骆成骧	luò chéng xiāng	297
 罗大伦	luó dà lún	63
+罗德里	luó dé lǐ	10
 罗德曼	luó dé màn	644
 罗迪克	luó dí kè	449
 洛厄尔	luò è ěr	16
@@ -8358,6 +8444,7 @@ sort: by_weight
 罗伊德	luó yī dé	642
 骆轶航	luò yì háng	19
 骆一禾	luò yī hé	380
+罗伊斯	luó yī sī	10
 罗永浩	luó yǒng hào	10268
 罗泽南	luó zé nán	53
 罗振玉	luó zhèn yù	185
@@ -8471,6 +8558,8 @@ sort: by_weight
 马可尼	mǎ kě ní	69
 马克沁	mǎ kè qìn	104
 马克思	mǎ kè sī	9203
+马克西	mǎ kè xī	10
+马库斯	mǎ kù sī	19
 马奎尔	mǎ kuí ěr	770
 马拉美	mǎ lā měi	490
 马拉特	mǎ lā tè	19
@@ -8530,6 +8619,7 @@ sort: by_weight
 马晓光	mǎ xiǎo guāng	6
 马晓霖	mǎ xiǎo lín	228
 马小跳	mǎ xiǎo tiào	75
+马晓旭	mǎ xiǎo xù	10
 马歇尔	mǎ xiē ěr	1234
 马谢尔	mǎ xiè ěr	52
 马些路	mǎ xiē lù	414
@@ -8703,6 +8793,8 @@ sort: by_weight
 梅纽因	méi niǔ yīn	50
 梅诺蒂	méi nuò dì	53
 梅普露	méi pǔ lù	369
+梅球王	méi qiú wáng	10
+煤球王	méi qiú wáng	10
 梅汝璈	méi rǔ áo	364
 梅圣俞	méi shèng yú	304
 梅帅元	méi shuài yuán	387
@@ -8847,6 +8939,7 @@ sort: by_weight
 米列娃	mǐ liè wá	464
 米南德	mǐ nán dé	9
 密涅瓦	mì niè wǎ	157
+米切尔	mǐ qiè ěr	10
 米琼恩	mǐ qióng ēn	9
 米丘林	mǐ qiū lín	428
 米塞斯	mǐ sāi sī	433
@@ -9010,6 +9103,7 @@ sort: by_weight
 莫绍谦	mò shào qiān	3
 摩哂陀	mó shěn tuó	320
 莫声谷	mò shēng gǔ	217
+魔术师	mó shù shī	10
 莫斯利	mò sī lì	100
 莫特森	mò tè sēn	19
 默滕斯	mò téng sī	28
@@ -9334,6 +9428,7 @@ sort: by_weight
 欧冶子	ōu yě zǐ	47
 帕巴拉	pà bā lā	3
 帕尔曼	pà ěr màn	220
+帕尔默	pà ěr mò	10
 帕奎奥	pà kuí ào	711
 帕梅拉	pà méi lā	499
 帕秋莉	pà qiū lì	292
@@ -9603,6 +9698,7 @@ sort: by_weight
 蓬佩奥	péng pèi ào	148
 蓬皮杜	péng pí dù	129
 彭赛列	péng sài liè	338
+彭世坤	péng shì kūn	10
 彭述之	péng shù zhī	477
 彭雪枫	péng xuě fēng	19
 彭一刚	péng yī gāng	41
@@ -10208,6 +10304,7 @@ sort: by_weight
 萨拉查	sà lā chá	129
 萨拉丁	sà lā dīng	443
 撒拉丁	sǎ lā dīng	338
+萨拉赫	sà lā hè	10
 萨拉斯	sà lā sī	44
 萨勒曼	sà lè màn	63
 萨利巴	sà lì bā	72
@@ -10370,6 +10467,7 @@ sort: by_weight
 上官喆	shàng guān zhé	13
 上甲微	shàng jiǎ wēi	338
 商羯罗	shāng jié luó	522
+商竣程	shāng jùn chéng	10
 尚可喜	shàng kě xǐ	126
 尚慕杰	shàng mù jié	3
 尚师徒	shàng shī tú	284
@@ -10452,6 +10550,7 @@ sort: by_weight
 沈钧儒	shěn jūn rú	22
 神刘备	shén liú bèi	100
 神吕蒙	shén lǚ méng	324
+沈梦雨	shěn mèng yǔ	10
 神奈子	shén nài zǐ	400
 神农氏	shén nóng shì	1262
 沈培平	shěn péi píng	486
@@ -10492,6 +10591,7 @@ sort: by_weight
 沈祖炎	shěn zǔ yán	212
 圣安纳	shèng ān nà	12
 圣保禄	shèng bǎo lù	13
+圣保罗	shèng bǎo luó	10
 圣本笃	shèng běn dǔ	576
 圣彼得	shèng bǐ dé	195
 圣彼德	shèng bǐ dé	176
@@ -10645,6 +10745,7 @@ sort: by_weight
 释永信	shì yǒng xìn	47
 石友三	shí yǒu sān	452
 石玉昆	shí yù kūn	369
+石宇奇	shí yǔ qí	10
 施愚山	shī yú shān	230
 石昱婷	shí yù tíng	3
 史玉柱	shǐ yù zhù	1919
@@ -11001,6 +11102,7 @@ sort: by_weight
 苏兆征	sū zhào zhēng	13
 苏贞昌	sū zhēn chāng	31
 苏振甲	sū zhèn jiǎ	99
+苏姿丰	sū zī fēng	320
 隋东亮	suí dōng liàng	310
 隋恭帝	suí gōng dì	19
 隋建国	suí jiàn guó	410
@@ -11032,6 +11134,7 @@ sort: by_weight
 孙立人	sūn lì rén	50
 孙培青	sūn péi qīng	392
 孙其峰	sūn qí fēng	3
+孙球王	sūn qiú wáng	10
 孙瑞雪	sūn ruì xuě	585
 孙十万	sūn shí wàn	536
 孙思邈	sūn sī miǎo	399
@@ -11042,6 +11145,7 @@ sort: by_weight
 孙兴慜	sūn xīng mǐn	509
 孙亚芳	sūn yà fāng	16
 孙逸仙	sūn yì xiān	25
+孙颖莎	sūn yǐng shā	10
 孙宇晨	sūn yǔ chén	1793
 孙元良	sūn yuán liáng	176
 孙越崎	sūn yuè qí	585
@@ -11816,8 +11920,10 @@ sort: by_weight
 汪潮涌	wāng cháo yǒng	9
 王宠惠	wáng chǒng huì	97
 王重阳	wáng chóng yáng	1030
+王楚钦	wáng chǔ qīn	10
 王春英	wáng chūn yīng	16
 汪春源	wāng chūn yuán	234
+王大雷	wáng dà léi	10
 网大为	wǎng dà wéi	28
 汪大燮	wāng dà xiè	418
 汪大渊	wāng dà yuān	6
@@ -11883,11 +11989,14 @@ sort: by_weight
 王利芬	wáng lì fēn	38
 王立军	wáng lì jūn	31
 王俪桥	wáng lì qiáo	58
+王励勤	wáng lì qín	10
 王立群	wáng lì qún	201
 汪林朋	wāng lín péng	338
 王洛宾	wáng luò bīn	50
 王麻子	wáng má zi	185
+王曼昱	wáng màn yù	10
 汪懋麟	wāng mào lín	220
+王梦洁	wáng mèng jié	10
 王梦恕	wáng mèng shù	16
 汪孟邹	wāng mèng zōu	279
 汪鸣銮	wāng míng luán	256
@@ -11907,6 +12016,7 @@ sort: by_weight
 王三运	wáng sān yùn	3
 王僧辩	wáng sēng biàn	82
 王僧孺	wáng sēng rú	284
+王珊珊	wáng shān shān	10
 汪慎生	wāng shèn shēng	202
 王审知	wáng shěn zhī	60
 王世充	wáng shì chōng	556
@@ -11929,6 +12039,7 @@ sort: by_weight
 王思聪	wáng sī cōng	2996
 王司马	wáng sī mǎ	950
 王司徒	wáng sī tú	349
+王思雨	wáng sī yǔ	10
 王太妃	wáng tài fēi	540
 王太后	wáng tài hòu	239
 汪廷珍	wāng tíng zhēn	225
@@ -11938,6 +12049,7 @@ sort: by_weight
 王文涛	wáng wén tāo	13
 汪文言	wāng wén yán	6
 王熙凤	wáng xī fèng	590
+王曦雨	wáng xī yǔ	10
 王羲之	wáng xī zhī	1718
 王献之	wáng xiàn zhī	490
 王小波	wáng xiǎo bō	4798
@@ -11948,6 +12060,7 @@ sort: by_weight
 王孝杰	wáng xiào jié	235
 汪筱林	wāng xiǎo lín	378
 汪笑侬	wāng xiào nóng	306
+王欣瑜	wáng xīn yú	10
 汪兴祖	wāng xīng zǔ	230
 王旭东	wáng xù dōng	31
 王旭光	wáng xù guāng	792
@@ -11957,7 +12070,9 @@ sort: by_weight
 王阳明	wáng yáng míng	2594
 王耀武	wáng yào wǔ	82
 汪野亭	wāng yě tíng	225
+王艺迪	wáng yì dí	10
 汪毅夫	wāng yì fū	382
+王一梅	wáng yī méi	10
 汪寅仙	wāng yín xiān	423
 汪应辰	wāng yīng chén	243
 汪永晨	wāng yǒng chén	351
@@ -11969,10 +12084,13 @@ sort: by_weight
 汪玉凯	wāng yù kǎi	603
 汪元量	wāng yuán liàng	13
 汪远孙	wāng yuǎn sūn	207
+王媛媛	wáng yuàn yuàn	10
+王云蕗	wáng yún lù	10
 王泽鉴	wáng zé jiàn	860
 汪曾祺	wāng zēng qí	900
 汪兆铭	wāng zhào míng	78
 汪兆镛	wāng zhào yōng	266
+王哲林	wáng zhé lín	10
 王贞白	wáng zhēn bái	69
 王镇恶	wáng zhèn è	549
 王正廷	wáng zhèng tíng	13
@@ -11983,6 +12101,7 @@ sort: by_weight
 王之命	wáng zhī mìng	549
 王之王	wáng zhī wáng	568
 汪志伊	wāng zhì yī	107
+王祉怡	wáng zhǐ yí	10
 王中军	wáng zhōng jūn	129
 汪中求	wāng zhōng qiú	292
 王自如	wáng zì rú	1084
@@ -12086,10 +12205,12 @@ sort: by_weight
 卫穆公	wèi mù gōng	202
 韦尼奥	wéi ní ào	472
 韦尼克	wéi ní kè	522
+维尼熊	wéi ní xióng	10
 魏鹏远	wèi péng yuǎn	846
 卫平侯	wèi píng hóu	180
 韦启美	wéi qǐ měi	171
 尾崎南	wěi qí nán	266
+魏秋月	wèi qiū yuè	10
 危全讽	wēi quán fěng	436
 魏如萱	wèi rú xuān	498
 魏如昀	wèi rú yún	28
@@ -12098,6 +12219,7 @@ sort: by_weight
 卫少儿	wèi shào ér	351
 蔚少辉	wèi shǎo huī	22
 韦绍兰	wéi shào lán	53
+威少爷	wēi shào ye	10
 尾身茂	wěi shēn mào	3
 魏圣美	wèi shèng měi	9
 韦世豪	wéi shì háo	590
@@ -12130,7 +12252,7 @@ sort: by_weight
 魏翁河	wèi wēng hé	50
 魏武帝	wèi wǔ dì	132
 卫武公	wèi wǔ gōng	38
-魏武侯	wèi wǔ hòu	323
+魏武侯	wèi wǔ hóu	323
 魏武王	wèi wǔ wáng	414
 魏无羡	wèi wú xiàn	179
 韦夏卿	wéi xià qīng	3
@@ -12359,6 +12481,7 @@ sort: by_weight
 乌国庆	wū guó qìng	324
 吴国桢	wú guó zhēn	6
 武国忠	wǔ guó zhōng	428
+吴海燕	wú hǎi yàn	10
 伍汉超	wǔ hàn chāo	684
 伍汉持	wǔ hàn chí	342
 伍汉墀	wǔ hàn chí	251
@@ -12397,6 +12520,7 @@ sort: by_weight
 武媚娘	wǔ mèi niáng	242
 伍美珍	wǔ měi zhēn	3
 吴孟超	wú mèng chāo	25
+吴梦洁	wú mèng jié	10
 吴敏霞	wú mǐn xiá	703
 武穆王	wǔ mù wáng	459
 乌纳斯	wū nà sī	310
@@ -12468,6 +12592,7 @@ sort: by_weight
 武延基	wǔ yán jī	315
 武延秀	wǔ yán xiù	13
 舞阳君	wǔ yáng jūn	324
+吴易昺	wú yì bǐng	10
 武翊黄	wǔ yì huáng	144
 巫漪丽	wū yī lì	26
 武亦姝	wǔ yì shū	44
@@ -13075,6 +13200,7 @@ sort: by_weight
 谢伟铨	xiè wěi quán	356
 谢文德	xiè wén dé	333
 谢文东	xiè wén dōng	477
+谢文能	xiè wén néng	10
 谢无量	xiè wú liàng	450
 谢希德	xiè xī dé	28
 谢希孟	xiè xī mèng	212
@@ -13314,6 +13440,7 @@ sort: by_weight
 许渊冲	xǔ yuān chōng	295
 虚渊玄	xū yuān xuán	515
 徐元直	xú yuán zhí	28
+徐云丽	xú yún lì	10
 徐云龙	xú yún lóng	22
 徐之才	xú zhī cái	297
 许智峰	xǔ zhì fēng	608
@@ -13399,6 +13526,7 @@ sort: by_weight
 雅可比	yǎ kě bǐ	711
 亚克零	yà kè líng	4
 亚莉莎	yà lì shā	1
+亚马尔	yà mǎ ěr	10
 亚玛谢	yà mǎ xiè	243
 雅木茶	yǎ mù chá	895
 雅努斯	yǎ nǔ sī	50
@@ -13463,6 +13591,7 @@ sort: by_weight
 阎敬铭	yán jìng míng	296
 颜景祥	yán jǐng xiáng	234
 严隽琪	yán juàn qí	304
+颜骏凌	yán jùn líng	10
 严凯泰	yán kǎi tài	346
 严可均	yán kě jūn	35
 岩窟王	yán kū wáng	446
@@ -13573,6 +13702,7 @@ sort: by_weight
 杨得志	yáng dé zhì	104
 杨登魁	yáng dēng kuí	490
 阳顶天	yáng dǐng tiān	666
+杨方旭	yáng fāng xù	10
 杨复光	yáng fù guāng	356
 杨福家	yáng fú jiā	35
 杨公卿	yáng gōng qīng	648
@@ -13583,6 +13713,7 @@ sort: by_weight
 杨国强	yáng guó qiáng	25
 杨国庆	yáng guó qìng	405
 杨国忠	yáng guó zhōng	914
+杨瀚森	yáng hàn sēn	10
 阳翰笙	yáng hàn shēng	16
 杨浩涌	yáng hào yǒng	94
 阳和平	yáng hé píng	16
@@ -13642,6 +13773,7 @@ sort: by_weight
 杨石先	yáng shí xiān	3
 杨受成	yáng shòu chéng	100
 杨守敬	yáng shǒu jìng	57
+杨舒予	yáng shū yǔ	10
 羊叔子	yáng shū zi	279
 杨嗣复	yáng sì fù	472
 扬斯基	yáng sī jī	414
@@ -13776,6 +13908,7 @@ sort: by_weight
 姚振华	yáo zhèn huá	1008
 姚仲明	yáo zhòng míng	270
 姚中英	yáo zhōng yīng	194
+姚主席	yáo zhǔ xí	10
 姚壮宪	yáo zhuàng xiàn	220
 姚子青	yáo zǐ qīng	378
 姚宗勋	yáo zōng xūn	243
@@ -13982,6 +14115,7 @@ sort: by_weight
 易培基	yì péi jī	22
 义渠王	yì qú wáng	62
 易人北	yì rén běi	3
+伊萨克	yī sà kè	10
 以赛亚	yǐ sài yà	182
 依沙那	yī shā nà	4
 易顺鼎	yì shùn dǐng	25
@@ -14590,6 +14724,7 @@ sort: by_weight
 袁晓岑	yuán xiǎo cén	225
 袁小田	yuán xiǎo tián	6
 袁晓园	yuán xiǎo yuán	247
+袁心玥	yuán xīn yuè	10
 袁行霈	yuán xíng pèi	513
 元行钦	yuán xíng qīn	410
 元修义	yuán xiū yì	328
@@ -14636,6 +14771,7 @@ sort: by_weight
 约基奇	yuē jī qí	5216
 乐靖宜	yuè jìng yí	9
 岳老三	yuè lǎo sān	66
+约老师	yuē lǎo shī	10
 约里奥	yuē lǐ ào	38
 约里克	yuē lǐ kè	74
 约米尼	yuē mǐ ní	284
@@ -14692,6 +14828,7 @@ sort: by_weight
 曾阿牛	zēng ā niú	35
 曾宝荪	zēng bǎo sūn	274
 曾成杰	zēng chéng jié	554
+曾春蕾	zēng chūn lěi	10
 曾德钧	zēng dé jūn	3
 曾凡博	zēng fán bó	85
 曾梵志	zēng fàn zhì	47
@@ -14753,6 +14890,7 @@ sort: by_weight
 扎木合	zhā mù hé	626
 札木合	zhá mù hé	319
 扎内蒂	zhā nèi dì	35
+扎球王	zhā qiú wáng	10
 查全性	zhā quán xìng	19
 查慎行	zhā shèn xíng	60
 查士标	zhā shì biāo	364
@@ -14822,6 +14960,7 @@ sort: by_weight
 章伯钧	zhāng bó jūn	9
 张伯苓	zhāng bó líng	72
 张伯伦	zhāng bó lún	1674
+张常宁	zhāng cháng níng	10
 张呈栋	zhāng chéng dòng	57
 张成泽	zhāng chéng zé	644
 张春桥	zhāng chūn qiáo	41
@@ -14858,6 +14997,7 @@ sort: by_weight
 张怀民	zhāng huái mín	110
 章皇后	zhāng huáng hòu	648
 张皇后	zhāng huáng hòu	517
+张继科	zhāng jì kē	10
 章家敦	zhāng jiā dūn	598
 张嘉佳	zhāng jiā jiā	383
 章家瑞	zhāng jiā ruì	306
@@ -14869,6 +15009,7 @@ sort: by_weight
 张建宗	zhāng jiàn zōng	576
 张近东	zhāng jìn dōng	774
 张静江	zhāng jìng jiāng	69
+张景胤	zhāng jǐng yìn	10
 张九龄	zhāng jiǔ líng	392
 张居正	zhāng jū zhèng	2697
 张君劢	zhāng jūn mài	44
@@ -14881,6 +15022,7 @@ sort: by_weight
 张立群	zhāng lì qún	22
 章良能	zhāng liáng néng	207
 章燎原	zhāng liáo yuán	531
+张琳艳	zhāng lín yàn	10
 张灵甫	zhāng líng fǔ	88
 张曼玉	zhāng màn yù	1510
 章民强	zhāng mín qiáng	320
@@ -14969,28 +15111,33 @@ sort: by_weight
 张翼德	zhāng yì dé	104
 章诒和	zhāng yí hé	594
 张一曼	zhāng yī màn	72
+张怡宁	zhāng yí níng	10
 张益唐	zhāng yì táng	648
 张荫麟	zhāng yīn lín	107
 章莹颖	zhāng yíng yǐng	264
 张幼仪	zhāng yòu yí	1570
 张玉良	zhāng yù liáng	16
+张玉宁	zhāng yù níng	10
 张悦然	zhāng yuè rán	107
 张云逸	zhāng yún yì	19
 章仔钧	zhāng zǎi jūn	225
 张择端	zhāng zé duān	107
 张兆和	zhāng zhào hé	639
 张召忠	zhāng zhào zhōng	132
+张镇麟	zhāng zhèn lín	10
 张真人	zhāng zhēn rén	609
 张志东	zhāng zhì dōng	471
 张之洞	zhāng zhī dòng	210
 张志军	zhāng zhì jūn	135
 张志明	zhāng zhì míng	506
 张智尧	zhāng zhì yáo	113
+张之臻	zhāng zhī zhēn	10
 张治中	zhāng zhì zhōng	44
 张仲景	zhāng zhòng jǐng	977
 张忠谋	zhāng zhōng móu	170
 张子强	zhāng zǐ qiáng	100
 章子欣	zhāng zi xīn	342
+张子宇	zhāng zǐ yǔ	10
 张自忠	zhāng zì zhōng	223
 张宗昌	zhāng zōng chāng	440
 章宗祥	zhāng zōng xiáng	16
@@ -15014,6 +15161,7 @@ sort: by_weight
 赵匡胤	zhào kuāng yìn	1670
 赵乐际	zhào lè jì	410
 赵立坚	zhào lì jiān	160
+赵丽娜	zhào lì nà	10
 赵黎平	zhào lí píng	950
 昭烈帝	zhāo liè dì	261
 赵烈文	zhào liè wén	75
@@ -15046,6 +15194,7 @@ sort: by_weight
 赵主父	zhào zhǔ fù	382
 赵庄子	zhào zhuāng zǐ	207
 赵子龙	zhào zǐ lóng	449
+赵紫阳	zhào zǐ yáng	79
 鹧鸪哨	zhè gū shào	302
 者勒蔑	zhě lè miè	360
 哲罗姆	zhé luó mǔ	405
@@ -15079,6 +15228,7 @@ sort: by_weight
 郑国公	zhèng guó gōng	16
 郑国光	zhèng guó guāng	612
 郑国江	zhèng guó jiāng	94
+郑海霞	zhèng hǎi xiá	10
 郑家纯	zhèng jiā chún	9
 郑俊怀	zhèng jùn huái	752
 郑俊英	zhèng jùn yīng	22
@@ -15088,6 +15238,8 @@ sort: by_weight
 郑丽文	zhèng lì wén	684
 郑南榕	zhèng nán róng	652
 郑亲王	zhèng qīn wáng	31
+郑钦文	zhèng qīn wén	10
+郑思维	zhèng sī wéi	10
 郑惟桐	zhèng wéi tóng	210
 郑文灿	zhèng wén càn	634
 郑武公	zhèng wǔ gōng	122
@@ -15270,6 +15422,7 @@ sort: by_weight
 周树人	zhōu shù rén	264
 周思聪	zhōu sī cōng	13
 周思王	zhōu sī wáng	202
+周苏红	zhōu sū hóng	10
 周太后	zhōu tài hòu	16
 周太王	zhōu tài wáng	28
 周太祖	zhōu tài zǔ	35
@@ -15510,6 +15663,7 @@ sort: by_weight
 庄襄王	zhuāng xiāng wáng	91
 庄雅婷	zhuāng yǎ tíng	179
 庄炎林	zhuāng yán lín	338
+庄宇珊	zhuāng yǔ shān	10
 庄蕴宽	zhuāng yùn kuān	346
 庄之蝶	zhuāng zhī dié	3
 庄智渊	zhuāng zhì yuān	9
@@ -17141,7 +17295,6 @@ sort: by_weight
 疯狂伊文	fēng kuáng yī wén	342
 冯内古特	féng nèi gǔ tè	472
 冯诺依曼	féng nuò yī màn	774
-冯诺伊曼	féng nuò yī màn	585
 丰绅殷德	fēng shēn yīn dé	450
 丰特奈尔	fēng tè nài ěr	266
 丰田副武	fēng tián fù wǔ	382
@@ -17220,6 +17373,10 @@ sort: by_weight
 福泽谕吉	fú zé yù jí	226
 伽达默尔	gā dá mò ěr	441
 噶玛拔希	gá mǎ bá xī	194
+盖德穆勒	gài dé mù lè	449
+盖尔范德	gài ěr fàn dé	360
+盖尔霍恩	gài ěr huò ēn	306
+盖吕萨克	gài lǚ sà kè	482
 干将莫邪	gān jiāng mò yé	204
 甘宁兴霸	gān níng xīng bà	117
 冈本一平	gāng běn yī píng	230
@@ -17268,7 +17425,6 @@ sort: by_weight
 戈德弗雷	gē dé fú léi	248
 戈德弗里	gē dé fú lǐ	274
 戈德弗瓦	gē dé fú wǎ	306
-盖德穆勒	gě dé mù lè	449
 戈德斯坦	gē dé sī tǎn	522
 戈德斯通	gē dé sī tōng	41
 戈登威泽	gē dēng wēi zé	220
@@ -17277,11 +17433,9 @@ sort: by_weight
 格敦嘉措	gé dūn jiā cuò	99
 戈尔德堡	gē ěr dé bǎo	180
 戈尔德温	gē ěr dé wēn	364
-盖尔范德	gě ěr fàn dé	360
 格尔凡德	gé ěr fán dé	207
 格尔丰德	gé ěr fēng dé	364
 格尔哈特	gé ěr hā tè	464
-盖尔霍恩	gě ěr huò ēn	306
 格莱斯顿	gé lái sī dùn	19
 戈兰斯基	gē lán sī jī	130
 格劳贝尔	gé láo bèi ěr	144
@@ -17321,7 +17475,6 @@ sort: by_weight
 葛罗莫夫	gé luó mò fū	162
 格罗斯曼	gé luó sī màn	242
 格罗斯让	gé luó sī ràng	72
-盖吕萨克	gě lǚ sà kè	482
 格迈纳尔	gé mài nà ěr	171
 格纳布里	gé nà bù lǐ	513
 格奈森瑙	gé nài sēn nǎo	684
@@ -21077,6 +21230,7 @@ sort: by_weight
 夏侯妙才	xià hóu miào cái	130
 夏侯始昌	xià hóu shǐ chāng	212
 夏侯太初	xià hóu tài chū	270
+夏侯元让	xià hóu yuán ràng	5
 夏里亚宾	xià lǐ yà bīn	351
 夏琳王妃	xià lín wáng fēi	315
 夏目贵志	xià mù guì zhì	486
@@ -22067,7 +22221,7 @@ sort: by_weight
 诸葛长民	zhū gě cháng mín	400
 诸葛孔明	zhū gé kǒng míng	546
 诸葛青云	zhū gě qīng yún	378
-诸葛武侯	zhū gě wǔ hòu	217
+诸葛武侯	zhū gě wǔ hóu	217
 诸葛正我	zhū gě zhèng wǒ	432
 竹鹤政孝	zhú hè zhèng xiào	346
 朱拉隆功	zhū lā lóng gōng	13
@@ -22126,6 +22280,8 @@ sort: by_weight
 桥本龙太郎	qiáo běn lóng tài láng	14
 若槻礼次郎	ruò guī lǐ cì láng	14
 山本权兵卫	shān běn quán bīng wèi	14
+田宫谦次郎	tián gōng qiān cì láng	10
+田龟源五郎	tián guī yuán wǔ láng	10
 威廉高德曼	wēi lián gāo dé màn	64
 西园寺公望	xī yuán sì gōng wàng	14
 小泉纯一郎	xiǎo quán chún yī láng	14

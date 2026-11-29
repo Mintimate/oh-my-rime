@@ -4,7 +4,7 @@
 #兼容词库，对于多字词汇两种读音的场景，手动维护到本表以及一些其他的杂项
 ---
 name: rime_mint.compatible
-version: "2026-10-29"
+version: "2026-11-29"
 sort: by_weight
 
 ...
@@ -25,10 +25,17 @@ sort: by_weight
 不落下	bú là xià	100
 横行	héng háng	554
 转转	zhuǎn zhuǎn	100
+深得	shēn dé	3426
+在调	zài tiáo	411
+在调	zài diào	203
+两相	liǎng xiàng	543
+卡紧	kǎ jǐn	35
 转一转	zhuǎn yì zhuǎn	39
 倒数	dào shù	1010
 省得	xǐng de	100
 不省得	bù xǐng de	100
+赚我	zuàn wǒ	7
+赚他	zuàn tā	10
 长住	zhǎng zhù	330
 行行	háng háng	300
 行子	xíng zǐ	10
