@@ -67,6 +67,7 @@ engine:
     - reverse_lookup_translator@stroke
     - script_translator
     - lua_translator@*unicode_translator                # Unicode 编码候选
+    - lua_translator@*model_status                       # 输入 /mx 检查语言模型状态
     - lua_translator@*force_gc                           # 暴力GC，尝试解决小狼毫长期使用的卡顿
   filters:
     - lua_filter@*autocap_filter           # 英文自动大写
@@ -250,6 +251,8 @@ speller:
     - 'derive/^(.*)-$/$1;/'
     - 'derive/^(.*)<$/$1,/'
     - 'derive/^(.*)\\$/$1>/'
+
+model_status: {dictionary: terra_pinyin, enable_user_dict: false}
 
 translator:
   dictionary: terra_pinyin

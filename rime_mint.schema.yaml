@@ -77,6 +77,7 @@ engine:
     - reverse_lookup_translator@radical_reverse_lookup
     - reverse_lookup_translator@wubi98_mint
     - reverse_lookup_translator@stroke
+    - lua_translator@*model_status                       # 输入 /mx 检查语言模型状态
     - lua_translator@*force_gc
     # - reverse_lookup_translator                   # 反查模块，多标签情况下去除
     # - echo_translator                             # ※ 没有候选词，返回字符
@@ -205,6 +206,8 @@ reduce_english_filter:
 # 中国农历配置
 chineseLunarCalendar_translator: lunar
 
+
+model_status: {dictionary: rime_mint, enable_user_dict: false}
 
 translator:
   # enable_correction: true      # Rime自带的按键纠错，适用于手机26键 参考: https://github.com/rime/librime/pull/228

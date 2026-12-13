@@ -51,6 +51,7 @@ engine:
     - lua_translator@*shijian              #农历、日期、节气、节日、时间、周、问候模板等等，触发清单看下文
     - table_translator@custom_phrase                     # 自定义短语 custom_phrase_t9.txt
     - lua_translator@*mint_calculator_translator         # 计算器（lua 动态表达式）
+    - lua_translator@*model_status                       # 输入 /mx 检查语言模型状态
     - lua_translator@*force_gc
   filters:
     - simplifier@emoji_suggestion
@@ -120,6 +121,8 @@ datetime_formats:
   - "Y年m月d日 H点M分"
   - "y/m/d I:M p"
 
+
+model_status: {dictionary: rime_mint, prism: rime_mint_t9, enable_user_dict: false}
 
 translator:
   dictionary: rime_mint         # 挂载主词库
