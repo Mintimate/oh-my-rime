@@ -193,12 +193,11 @@ translator:
   enable_charset_filter: false          # 开启字符集过滤
   enable_completion: false              # 是否显示编码未输入完整的词条
   enable_sentence: false                # 句子输入模式
-  enable_user_dict: false               # 是否开启用户词典（用户词典记录动态字词频，用户词）
+  enable_user_dict: false           # 关闭用户词典，根据用户输入调频（默认开启，形码本身字重低或没有，理论上不需要调频）
   enable_encoder: false
   encode_commit_history: false          # 是否对已上屏词自动成词（仅 table_translator 有效）
   disable_user_dict_for_patterns:   # 对于以下模式禁用用户词典
     - "^z.*$"                       # 以字母"z"开头的任意字符串
-  enable_user_dict: false           # 关闭用户词典，根据用户输入调频（默认开启，形码本身字重低或没有，理论上不需要调频）
 
 # 英文输入
 melt_eng:
