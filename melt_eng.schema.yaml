@@ -111,6 +111,8 @@ algebra_common:
   - derive/^([a-z]{8})/\U$1/
   - derive/^([a-z]{9})/\U$1/
   - derive/^([a-z]{10})/\U$1/
+  # 禁用单字母编码，避免 C++、C# 等词条去掉符号后匹配单个字母
+  - erase/^[a-zA-Z]$/
 
 # 全拼
 algebra_rime_ice:
