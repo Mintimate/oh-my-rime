@@ -151,6 +151,7 @@ local hidden_comment_types = {
     phrase = true,
     sentence = true,
     user_phrase = true,
+    completion = true,
 }
 
 local function update_comment(cand, env)
